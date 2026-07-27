@@ -1,0 +1,11 @@
+# Ignore local model output/cache directories
+my_saved_models/
+checkpoint-*/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Ignore Hugging Face cache folder if created inside project
+.cache/
